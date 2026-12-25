@@ -25,7 +25,7 @@ load_dotenv()
 from langsmith import Client
 
 # Project name comes from .env (LANGSMITH_PROJECT); override with --project.
-DEFAULT_PROJECT = os.getenv("LANGSMITH_PROJECT")
+DEFAULT_PROJECT = os.getenv("LANGSMITH_AGENT_ID")
 
 # Runtime tracebacks (captured in run.error and sometimes inputs/outputs) bake in
 # the absolute path of the local install, e.g.
